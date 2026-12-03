@@ -1,6 +1,6 @@
 {
   "name": "@fz/is-my-horse",
-  "version": "0.0.14",
+  "version": "0.0.15",
   "private": true,
   "devDependencies": {
     "@capacitor/android": "^7.4.4",
@@ -22,6 +22,9 @@
     "@fz/admin-page-manage-team": "workspace:*",
     "@fz/admin-page-members": "workspace:*",
     "@fz/admin-page-roster": "workspace:*",
+    "@fz/feeding-page-admin-settings": "workspace:*",
+    "@fz/feeding-page-horse-dashboard": "workspace:*",
+    "@fz/feeding-page-schedule-edit": "workspace:*",
     "@fz/shared-data-access": "workspace:*",
     "@fz/shared-ui-shell": "workspace:*",
     "@fz/social-page-dashboard": "workspace:*",

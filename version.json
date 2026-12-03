@@ -1,11 +1,11 @@
 {
-  "version": "0.0.14",
-  "build": "13",
-  "note": "Android backbutton and Desktop fixes",
+  "version": "0.0.15",
+  "build": "14",
+  "note": "Fix roster slots not loading past 1000 rows",
   "minNativeVersion": {
     "android": 1,
     "ios": "1"
   },
-  "downloadUrl": "https://github.com/jouke/is-my-horse-deployment/releases/download/v0.0.14/is-my-horse.0.0.14.13.dist.zip",
-  "latest_db_migration": "20260118161745_get_latest_migration.sql"
+  "downloadUrl": "https://github.com/jouke/is-my-horse-deployment/releases/download/v0.0.15/is-my-horse.0.0.15.14.dist.zip",
+  "latest_db_migration": "20260207120000_submit_feeding_schedule.sql"
 }
